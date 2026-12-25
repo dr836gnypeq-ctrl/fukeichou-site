@@ -162,32 +162,9 @@ if(typeof lucide !== 'undefined'){
 (function(){
   var isMobile = window.innerWidth <= 768;
 
-  /* 1. Feature cards アコーディオン (mobile only) */
-  if(isMobile){
-    document.querySelectorAll('.feature-card').forEach(function(card){
-      var q = card.querySelector('.feature-q');
-      if(q) q.classList.add('feature-q-toggle');
-      card.addEventListener('click', function(){
-        card.classList.toggle('fc-open');
-      });
-    });
-  }
+  /* 1. Feature cards: 折りたたみ廃止。答えを常に表示する */
 
-  /* 2. 本物宣言カード: 本文fold + 「続きを読む」ボタン */
-  document.querySelectorAll('.authentic-card').forEach(function(card){
-    var p = card.querySelector('p');
-    if(!p) return;
-    p.classList.add('auth-text');
-    var btn = document.createElement('button');
-    btn.className = 'btn-auth-expand';
-    btn.textContent = '続きを読む →';
-    btn.addEventListener('click', function(e){
-      e.stopPropagation();
-      card.classList.add('auth-expanded');
-      btn.style.display = 'none';
-    });
-    card.appendChild(btn);
-  });
+  /* 2. 本物宣言カード: 折りたたみ廃止。全文を常に表示する */
 
   /* 3. クリニックペインカード: 4枚目を「もっと見る」 */
   if(isMobile){
