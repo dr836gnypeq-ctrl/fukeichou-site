@@ -106,6 +106,15 @@ canvas.ql-bit-canvas{height:40px}
 .ql-banding-lr .ql-zoom-arrow::before{content:'↓ 拡大'}
 .ql-reason-step:not(:last-child)::after{content:'↓';right:auto;left:20px;top:auto;bottom:-14px}
 }
+
+/* Spec table: stack each row on phones (3 columns do not fit) */
+@media(max-width:600px){
+.ql-spec-table,.ql-spec-table tbody,.ql-spec-table tr,.ql-spec-table td{display:block}
+.ql-spec-table tr:first-child{display:none}
+.ql-spec-table tr{padding:16px 0;border-bottom:1px solid var(--border)}
+.ql-spec-table tr:last-child{border-bottom:none}
+.ql-spec-table td{padding:2px 0;border-bottom:none}
+}
 </style>
 
 <!-- Hero -->
@@ -347,7 +356,7 @@ canvas.ql-bit-canvas{height:40px}
         <strong>実験2（解像度とダイナミックレンジを分離）：</strong><br>
         ・<strong>ダイナミックレンジ（HDR。広い色域を含む）の主効果：有意（p = .038）</strong><br>
         ・<strong>解像度（4K vs HD）の主効果：有意差なし（p = .83）</strong><br><br>
-        没入感を左右したのは解像度ではなく、<strong>ダイナミックレンジ（HDR。広い色域を含む）の有無</strong>だった。</p>
+        この実験で没入感に有意な差が出たのは、解像度ではなく、<strong>ダイナミックレンジ（HDR。広い色域を含む）の有無</strong>だった。</p>
         <div class="ev-study-note" style="margin-top:14px">測定しているのは「没入感＝注意の集中」であり、鎮静やストレス低減、生理指標ではありません。待合室で求められる「穏やかさ」とは別の構成概念です。また素材は音声つきで物語性の強いBBCの自然史番組で、風景帖の無音・無物語のループとは条件が異なるため、音量ゼロ運用の根拠にはなりません。被験者は大学に在籍する19〜64歳です。</div>
       </div>
       <p style="font-size:.8rem;color:var(--ink-faint);line-height:1.8;margin-bottom:0">※統計記号：p は有意確率（p &lt; 0.05 で「偶然でない差」と判定）。F は分散分析の検定統計量。以下の論文でも同じ基準を使用しています。</p>
