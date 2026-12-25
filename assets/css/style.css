@@ -326,15 +326,6 @@ a:hover{color:var(--gold)}
   .comp-table-scroll{border:1px solid var(--border);border-radius:8px}
 }
 
-/* Feature cards アコーディオン (mobile) */
-@media(max-width:768px){
-  .feature-card{cursor:pointer;-webkit-tap-highlight-color:transparent}
-  .feature-card .feature-a{max-height:0;overflow:hidden;transition:max-height .38s ease,margin-top .38s ease;margin-top:0}
-  .feature-card.fc-open .feature-a{max-height:800px;margin-top:10px}
-  .feature-q-toggle::after{content:" ＋";font-size:1rem;font-weight:300;color:var(--moss);float:right}
-  .feature-card.fc-open .feature-q-toggle::after{content:" －"}
-}
-
 /* 「もっと見る」ボタン */
 .btn-show-more{display:block;margin:20px auto 0;padding:10px 32px;font-size:.88rem;font-family:var(--sans);color:var(--moss);background:transparent;border:1px solid var(--moss);border-radius:6px;cursor:pointer;transition:all .25s var(--ease);letter-spacing:.04em}
 .btn-show-more:hover{background:var(--moss);color:#fff}

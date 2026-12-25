@@ -162,16 +162,7 @@ if(typeof lucide !== 'undefined'){
 (function(){
   var isMobile = window.innerWidth <= 768;
 
-  /* 1. Feature cards アコーディオン (mobile only) */
-  if(isMobile){
-    document.querySelectorAll('.feature-card').forEach(function(card){
-      var q = card.querySelector('.feature-q');
-      if(q) q.classList.add('feature-q-toggle');
-      card.addEventListener('click', function(){
-        card.classList.toggle('fc-open');
-      });
-    });
-  }
+  /* 1. Feature cards: 折りたたみ廃止。答えを常に表示する */
 
   /* 2. 本物宣言カード: 折りたたみ廃止。全文を常に表示する */
 
